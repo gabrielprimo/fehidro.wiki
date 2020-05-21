@@ -9,10 +9,10 @@
 * RF08 Os membros da CT-PG não poderão pontuar propostas da sua própria entidade.
 * RF09 Propostas serão classificadas em ordem decrescente de pontuação.
 * RF10 As propostas serão desclassificadas se tiver: 
-* pontuação zero em três ou mais itens (critérios de 1 a a 1 j do apêndice V da deliberação);
-* pontuação inferior a 60 pontos no item 5 do apêndice V - Relevância da deliberação;
-* pontuação inferior a 120 pontos;
-* itens 2 e 3 do apêndice V - Relevância da deliberação forem ausentes.
+  * pontuação zero em três ou mais itens (critérios de 1 a a 1 j do apêndice V da deliberação);
+  * pontuação inferior a 60 pontos no item 5 do apêndice V - Relevância da deliberação;
+  * pontuação inferior a 120 pontos;
+  * itens 2 e 3 do apêndice V - Relevância da deliberação forem ausentes.
 * RF11 Pontuação máxima da proposta: 200 pontos.
 * RF12 O sistema deve permitir a geração de 3 tipos de relatórios: 
        * por subPDC;
