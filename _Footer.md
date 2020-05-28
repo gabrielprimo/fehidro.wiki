@@ -1,1 +1,0 @@
-![](https://i.ibb.co/Hqvtfxt/CASO-DE-USO-V1-0.jpg)
