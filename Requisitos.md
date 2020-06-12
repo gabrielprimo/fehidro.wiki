@@ -24,7 +24,7 @@
 * RN04 Propostas serão classificadas em ordem decrescente de pontuação.
 * RN05 Os membros da CT-PG não poderão pontuar propostas da sua própria entidade.
 * RN06 As propostas serão desclassificadas se tiver: 
-  * pontuação zero em três ou mais itens (critérios de 1 a a 1 j do apêndice V da deliberação);
+  * pontuação zero em três ou mais itens (subcritérios de 1 a a 1 j do apêndice V da deliberação);
   * pontuação inferior a 60 pontos no item 5 do apêndice V - Relevância da deliberação;
   * pontuação inferior a 120 pontos;
   * itens 2 e 3 do apêndice V - Relevância da deliberação forem ausentes.
