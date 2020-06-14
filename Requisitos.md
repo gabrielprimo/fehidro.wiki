@@ -6,9 +6,10 @@
 * RF05 A CT-PG deve emitir os relatórios que analisou *.
 * RF06 A Secretaria Executiva deverá receber um comunicado informando o fim da análise de todos os avaliadores.
 * RF07 Implementar um algoritmo para tomada de decisão em caso de empate de acordo com os critérios da deliberação.
-* RF08 O sistema deve permitir a geração de 2 tipos de relatórios: 
+* RF08 O sistema deve permitir a geração de 3 tipos de relatórios: 
   * parcial;
-  * geral por ranking de classificação e desclassificação.
+  * geral por ranking de classificação;
+  * desclassificação.
 * RF09 O sistema deve apresentar apenas os critérios relacionados ao tema da proposta (itens 1e, 1f, 1h e 1i do apêndice V da deliberação).
 
 ## Requisitos Não Funcionais
