@@ -31,9 +31,9 @@ Procedimento:
 3. Clicar no botão “Relatório Final”.
 
 Resultado Esperado:
-6. O sistema deverá abrir a tela de Deliberações.
-7. O sistema deverá mostrar na tela os botões “Relatório por SubPDC” e “Relatório Final”.
-8. O sistema deverá gerar o relatório final e checar os textos dos nomes das propostas de acordo com o esperado.
+1. O sistema deverá abrir a tela de Deliberações.
+2. O sistema deverá mostrar na tela os botões “Relatório por SubPDC” e “Relatório Final”.
+3. O sistema deverá gerar o relatório final e checar os textos dos nomes das propostas de acordo com o esperado.
 
  
 ## Teste 3: Unitário - Web - Soma das pontuações
