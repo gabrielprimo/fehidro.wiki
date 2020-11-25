@@ -55,7 +55,7 @@ Resultado Esperado:
 4. Soma das notas no método “getSoma()” efetuada com sucesso, gerando o resultado de 25 como o esperado.
 
 
-## Teste 4: Unitário - Web - Situação das propostas (classificadas ou desclassificadas pela pontuação)
+## Teste 4: Unitário - Web - Situação das propostas (classificadas ou desclassificadas)
 
 Objetivo: Verificar se o método “getStringDesclassificado()” da classe ItemRelatorio (package fehidro.control) está funcionando corretamente. Esse método verifica se a proposta está classificada ou não, a partir de sua pontuação. Se a pontuação for menor do que 120, a proposta é considerada desclassificada.
 
