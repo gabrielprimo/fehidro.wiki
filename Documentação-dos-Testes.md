@@ -91,7 +91,7 @@ Resultado Esperado:
 3. Após verificação, se todos os textos esperados forem localizados e renderizados com sucesso, o Flutter irá mostrar um ícone verde e informar que o teste foi concluído com sucesso. 
 
 
-## Teste 6: Widget – Mobile – Ícone
+## Teste 6: Widget – Mobile – Renderização de ícone na tela
 
 Objetivo: Verificar se a tela "Avaliação detalhe" foi renderizada corretamente, buscando o ícone “voltar” (seta para a esquerda).
 
@@ -108,7 +108,7 @@ Resultado Esperado:
 3. Após verificação, se o ícone for localizado e renderizado com sucesso, o Flutter irá mostrar um ícone verde e informar que o teste foi concluído com sucesso. 
 
 
-## Teste 7: Widget – Mobile – Gestos na Tela
+## Teste 7: Widget – Mobile – Função dos gestos na tela
 
 Objetivo: Verificar se as funções de gestos desejadas na aplicação estão funcionando corretamente.
 
@@ -126,7 +126,7 @@ Resultado Esperado:
 4. Após verificação, se todos os gestos forem executados corretamente, o Flutter irá mostrar um ícone verde e informar que o teste foi concluído com sucesso. 
 
 
-## Teste 8: Widget – Mobile – Key
+## Teste 8: Widget – Mobile – Busca de uma Key
 
 Objetivo: Teste para encontrar uma key (ID) específica no código.
 
