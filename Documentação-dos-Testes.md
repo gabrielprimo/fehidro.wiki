@@ -1,4 +1,4 @@
-## Teste 1: Funcional - Web
+## Teste 1: Funcional - Web - Geração de relatório por SubPDC
 
 Objetivo: Verificar se a consulta do relatório por SubPDC está funcionando corretamente, como também se o texto está de acordo com o esperado.
 
@@ -19,7 +19,7 @@ Resultado Esperado:
 5. O sistema deverá gerar o relatório por SubPDC e checar os textos dos títulos de acordo com o esperado.
 
 
-## Teste 2: Funcional - Web
+## Teste 2: Funcional - Web - Geração de relatório final
 
 Objetivo: Verificar se a consulta do relatório final está funcionando corretamente, como também se o texto está de acordo com o esperado.
 
@@ -36,7 +36,7 @@ Resultado Esperado:
 8. O sistema deverá gerar o relatório final e checar os textos dos títulos de acordo com o esperado.
 
  
-## Teste 3: Unitário - Web
+## Teste 3: Unitário - Web - Soma das pontuações
 
 Objetivo: Verificar se o método “getSoma()” da classe ItemRelatorio (package fehidro.control) está funcionando corretamente. Esse método realiza a soma das pontuações das avaliações.
 
@@ -55,7 +55,7 @@ Resultado Esperado:
 4. Soma das notas no método “getSoma()” efetuada com sucesso, gerando o resultado de 25 como o esperado.
 
 
-## Teste 4: Unitário - Web
+## Teste 4: Unitário - Web - Checar se as propostas estão classificadas ou desclassificadas pela pontuação
 
 Objetivo: Verificar se o método “getStringDesclassificado()” da classe ItemRelatorio (package fehidro.control) está funcionando corretamente. Esse método verifica se a proposta está classificada ou não, a partir de sua pontuação. Se a pontuação for menor do que 120, a proposta é considerada desclassificada.
 
