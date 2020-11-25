@@ -120,7 +120,7 @@ Pré-Condição: Usuário deve estar logado.
 Procedimento: 
 1. Foi criada uma classe chamada de “widget_test.dart”.
 2. Foi selecionado o ícone PDF para ser usado como teste.
-3. Foram** usados os comandos “tap”, que tornam possível testar gestos como: aperto de um ícone, um click comum, apertar e segurar e 2 apertos rápidos.
+3. Foi usado o comando “tap”, que torna possível testar gestos como: aperto de um ícone, um click comum, apertar e segurar e 2 apertos rápidos.
 
 Resultado Esperado:
 1. O teste iniciará localizando o ícone PDF.
