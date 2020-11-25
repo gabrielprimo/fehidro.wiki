@@ -16,7 +16,7 @@ Resultado Esperado:
 2. O sistema deverá mostrar na tela os botões “Relatório por SubPDC” e “Relatório Final”.
 3. O sistema deverá mostrar o campo de SubPDC.
 4. O sistema deverá mostrar as opções de SUBPDC que está disponível para selecionar.
-5. O sistema deverá gerar o relatório por SubPDC e checar os textos dos títulos de acordo com o esperado.
+5. O sistema deverá gerar o relatório por SubPDC e checar os textos dos nomes das propostas de acordo com o esperado.
 
 
 ## Teste 2: Funcional - Web - Geração de relatório final
@@ -33,7 +33,7 @@ Procedimento:
 Resultado Esperado:
 6. O sistema deverá abrir a tela de Deliberações.
 7. O sistema deverá mostrar na tela os botões “Relatório por SubPDC” e “Relatório Final”.
-8. O sistema deverá gerar o relatório final e checar os textos dos títulos de acordo com o esperado.
+8. O sistema deverá gerar o relatório final e checar os textos dos nomes das propostas de acordo com o esperado.
 
  
 ## Teste 3: Unitário - Web - Soma das pontuações
