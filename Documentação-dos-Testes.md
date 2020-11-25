@@ -54,6 +54,7 @@ Resultado Esperado:
 3. Avaliação “a” com pontuação 5 e avaliação “a2” com pontuação 20.
 4. Soma das notas no método “getSoma()” efetuada com sucesso, gerando o resultado de 25 como o esperado.
 
+*Imagem em anexo na pasta "Documentação dos Testes (Imagens)"
 
 ## Teste 4: Unitário - Web - Situação das propostas (classificadas ou desclassificadas)
 
@@ -73,6 +74,7 @@ Resultado Esperado:
 3. Avaliação “a” com pontuação 121.
 4. Método “getStringDesclassificado()” efetuado com sucesso, gerando o resultado “Classificado” como o esperado. 
 
+*Imagem em anexo na pasta "Documentação dos Testes (Imagens)"
 
 ## Teste 5: Widget – Mobile – Renderização de textos na tela
 
@@ -90,6 +92,7 @@ Resultado Esperado:
 2. Os textos desejados são: “Nome do projeto”, “Nome da Instituição”, Nome do Avaliador”, “Email”, “Pontuação nota”, “Desclassificável”, “Nota título” e “Subcritério título”.
 3. Após verificação, se todos os textos esperados forem localizados e renderizados com sucesso, o Flutter irá mostrar um ícone verde e informar que o teste foi concluído com sucesso. 
 
+*Imagem em anexo na pasta "Documentação dos Testes (Imagens)"
 
 ## Teste 6: Widget – Mobile – Renderização de ícone na tela
 
