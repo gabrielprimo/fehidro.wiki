@@ -1,18 +1,21 @@
 Teste 1: Funcional - Web
+
 Objetivo: Verificar se a consulta do relatório por SubPDC está funcionando corretamente, como também se o texto está de acordo com o esperado.
 Pré-Condição: Usuário deve estar logado e devem existir algumas avaliações cadastradas.
+
 Procedimento: 
-1.	Informar login e senha e clicar no botão “Login”.
-2.	Clicar no botão “Relatório”.
-3.	Clicar no botão “Relatório por SubPDC”.
-4.	Clicar e selecionar o SubPDC que deseja verificar.
-5.	Clicar no botão “Relatório”.
+1. Informar login e senha e clicar no botão “Login”.
+2. Clicar no botão “Relatório”.
+3. Clicar no botão “Relatório por SubPDC”.
+4. Clicar e selecionar o SubPDC que deseja verificar.
+5. Clicar no botão “Relatório”.
+
 Resultado Esperado:
-1.	O sistema deverá abrir a tela de Deliberações.
-2.	O sistema deverá mostrar na tela os botões “Relatório por SubPDC” e “Relatório Final”.
-3.	O sistema deverá mostrar o campo de SubPDC.
-4.	O sistema deverá mostrar as opções de SUBPDC que está disponível para selecionar.
-5.	O sistema deverá gerar o relatório por SubPDC e checar os textos dos títulos de acordo com o esperado.
+1. O sistema deverá abrir a tela de Deliberações.
+2. O sistema deverá mostrar na tela os botões “Relatório por SubPDC” e “Relatório Final”.
+3. O sistema deverá mostrar o campo de SubPDC.
+4. O sistema deverá mostrar as opções de SUBPDC que está disponível para selecionar.
+5. O sistema deverá gerar o relatório por SubPDC e checar os textos dos títulos de acordo com o esperado.
 
 Teste 2: Funcional - Web
 Objetivo: Verificar se a consulta do relatório final está funcionando corretamente, como também se o texto está de acordo com o esperado.
