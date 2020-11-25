@@ -1,4 +1,4 @@
-Teste 1: Funcional - Web
+# Teste 1: Funcional - Web
 
 Objetivo: Verificar se a consulta do relatório por SubPDC está funcionando corretamente, como também se o texto está de acordo com o esperado.
 
